@@ -1,6 +1,16 @@
 {
   "capital": 900.35,
-  "position": null,
+  "position": {
+    "paire": "XRPUSDT",
+    "entree": 0.9407,
+    "levier": 1,
+    "mise": 900.35,
+    "sl": 0.9356358285330033,
+    "tp": 0.9508283429339932,
+    "derniere_bougie": 1795959000000,
+    "bougies": 0,
+    "heure": "2026-11-29T14:44+01:00"
+  },
   "jour": "2026-11-29",
   "trades_jour": 3,
   "gagnants_jour": 1,
@@ -8,7 +18,7 @@
   "signaux_vus": {
     "BTCUSDT": 1795906800000,
     "BNBUSDT": 1795877100000,
-    "XRPUSDT": 1794914100000,
+    "XRPUSDT": 1795959000000,
     "ETHUSDT": 1795931100000,
     "SOLUSDT": 1795831200000,
     "DOGEUSDT": 1795903200000,
