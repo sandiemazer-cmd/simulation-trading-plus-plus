@@ -1,18 +1,8 @@
 {
-  "capital": 904.12,
-  "position": {
-    "paire": "ETHUSDT",
-    "entree": 1652.01,
-    "levier": 1,
-    "mise": 904.12,
-    "sl": 1648.4176803530745,
-    "tp": 1659.1946392938512,
-    "derniere_bougie": 1795931100000,
-    "bougies": 0,
-    "heure": "2026-11-29T06:59+01:00"
-  },
+  "capital": 900.35,
+  "position": null,
   "jour": "2026-11-29",
-  "trades_jour": 2,
+  "trades_jour": 3,
   "gagnants_jour": 1,
   "recap_envoye": "2026-11-28",
   "signaux_vus": {
