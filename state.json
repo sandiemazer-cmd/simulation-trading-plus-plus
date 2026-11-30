@@ -1,6 +1,16 @@
 {
   "capital": 890.42,
-  "position": null,
+  "position": {
+    "paire": "ETHUSDT",
+    "entree": 1654.36,
+    "levier": 1,
+    "mise": 890.42,
+    "sl": 1646.4889074525831,
+    "tp": 1670.1021850948334,
+    "derniere_bougie": 1796076000000,
+    "bougies": 0,
+    "heure": "2026-11-30T23:14+01:00"
+  },
   "jour": "2026-11-30",
   "trades_jour": 2,
   "gagnants_jour": 0,
@@ -9,7 +19,7 @@
     "BTCUSDT": 1795906800000,
     "BNBUSDT": 1795877100000,
     "XRPUSDT": 1795959000000,
-    "ETHUSDT": 1795931100000,
+    "ETHUSDT": 1796076000000,
     "SOLUSDT": 1795831200000,
     "DOGEUSDT": 1796033700000,
     "AVAXUSDT": 1796059800000
