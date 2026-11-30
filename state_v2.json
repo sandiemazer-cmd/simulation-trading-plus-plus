@@ -1,12 +1,23 @@
 {
   "capital": 988.01,
-  "position": null,
+  "position": {
+    "paire": "DOGEUSDT",
+    "entree": 0.05826,
+    "levier": 1,
+    "mise": 988.01,
+    "sl": 0.0576774,
+    "tp": 0.0594252,
+    "derniere_bougie": 1796033700000,
+    "bougies": 0,
+    "heure": "2026-11-30T11:29+01:00"
+  },
   "jour": "2026-11-30",
   "trades_jour": 0,
   "gagnants_jour": 0,
   "recap_envoye": "2026-11-29",
   "signaux_vus": {
-    "SOLUSDT": 1795831200000
+    "SOLUSDT": 1795831200000,
+    "DOGEUSDT": 1796033700000
   },
   "debut": "2026-11-11T00:14+01:00"
 }
