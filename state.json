@@ -1,13 +1,23 @@
 {
   "capital": 897.1,
-  "position": null,
+  "position": {
+    "paire": "BNBUSDT",
+    "entree": 434.7,
+    "levier": 1,
+    "mise": 897.1,
+    "sl": 433.20862197201495,
+    "tp": 437.6827560559701,
+    "derniere_bougie": 1797595200000,
+    "bougies": 0,
+    "heure": "2026-12-18T13:14+01:00"
+  },
   "jour": "2026-12-18",
   "trades_jour": 0,
   "gagnants_jour": 0,
   "recap_envoye": "2026-12-17",
   "signaux_vus": {
     "BTCUSDT": 1795906800000,
-    "BNBUSDT": 1795877100000,
+    "BNBUSDT": 1797595200000,
     "XRPUSDT": 1795959000000,
     "ETHUSDT": 1796076000000,
     "SOLUSDT": 1795831200000,
