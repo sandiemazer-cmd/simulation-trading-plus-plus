@@ -1,18 +1,8 @@
 {
-  "capital": 976.16,
-  "position": {
-    "paire": "BNBUSDT",
-    "entree": 451.8,
-    "levier": 1,
-    "mise": 976.16,
-    "sl": 447.28200000000004,
-    "tp": 460.836,
-    "derniere_bougie": 1797753600000,
-    "bougies": 0,
-    "heure": "2026-12-20T09:14+01:00"
-  },
+  "capital": 964.46,
+  "position": null,
   "jour": "2026-12-20",
-  "trades_jour": 0,
+  "trades_jour": 1,
   "gagnants_jour": 0,
   "recap_envoye": "2026-12-19",
   "signaux_vus": {
