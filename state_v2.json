@@ -1,13 +1,24 @@
 {
   "capital": 976.16,
-  "position": null,
+  "position": {
+    "paire": "BNBUSDT",
+    "entree": 451.8,
+    "levier": 1,
+    "mise": 976.16,
+    "sl": 447.28200000000004,
+    "tp": 460.836,
+    "derniere_bougie": 1797753600000,
+    "bougies": 0,
+    "heure": "2026-12-20T09:14+01:00"
+  },
   "jour": "2026-12-20",
   "trades_jour": 0,
   "gagnants_jour": 0,
   "recap_envoye": "2026-12-19",
   "signaux_vus": {
     "SOLUSDT": 1795831200000,
-    "DOGEUSDT": 1796033700000
+    "DOGEUSDT": 1796033700000,
+    "BNBUSDT": 1797753600000
   },
   "debut": "2026-11-11T00:14+01:00"
 }
