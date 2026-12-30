@@ -1,17 +1,27 @@
 {
   "capital": 871.59,
-  "position": null,
+  "position": {
+    "paire": "DOGEUSDT",
+    "entree": 0.04676,
+    "levier": 1,
+    "mise": 871.59,
+    "sl": 0.04645202325606595,
+    "tp": 0.04737595348786812,
+    "derniere_bougie": 1798669800000,
+    "bougies": 0,
+    "heure": "2026-12-30T23:44+01:00"
+  },
   "jour": "2026-12-30",
   "trades_jour": 0,
   "gagnants_jour": 0,
-  "recap_envoye": "2026-12-29",
+  "recap_envoye": "2026-12-30",
   "signaux_vus": {
     "BTCUSDT": 1795906800000,
     "BNBUSDT": 1797753600000,
     "XRPUSDT": 1798309800000,
     "ETHUSDT": 1797949800000,
     "SOLUSDT": 1795831200000,
-    "DOGEUSDT": 1796033700000,
+    "DOGEUSDT": 1798669800000,
     "AVAXUSDT": 1796059800000
   },
   "debut": "2026-11-06T15:21+01:00"
